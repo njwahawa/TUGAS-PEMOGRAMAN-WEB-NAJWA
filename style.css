@@ -1,0 +1,103 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+background:#ffe0ef;
+color:#ff026f;
+}
+
+header{
+background:#ff6a94;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+main{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:#fff0e5;
+padding:25px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+
+/* PROFIL FOTO */
+
+.profil{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+gap:20px;              /* jarak antar foto */
+padding:10px;
+justify-items:center;
+}
+
+
+/* GAMBAR DI DALAM PROFIL */
+
+.profil img{
+width:300px;           /* lebar foto */
+height:500px;          /* panjang foto */
+object-fit:cover;
+border-radius:10px;
+border:3px solid #ffb3c6;
+}
+
+
+/* EDUCATION */
+
+.edu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:15px;
+}
+
+.edu-item{
+text-align:center;
+}
+
+.edu-item img{
+width:200px;
+}
+
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+padding:10px 20px;
+margin:5px;
+background:#ff8fb1;
+color:white;
+text-decoration:none;
+border-radius:20px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#ff6f9f;
+}
+
+
+/* CENTER */
+
+.center{
+text-align:center;
+}
+
+
+/* FOOTER */
+
+footer{
+text-align:center;
+background:#ff8fb1;
+color:white;
+padding:10px;
+margin-top:30px;
+}
